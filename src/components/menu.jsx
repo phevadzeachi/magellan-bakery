@@ -60,7 +60,7 @@ function Menu() {
       <div className="menu-category">
         <h3>☕ ყავა და ლუდი</h3>
 
-        <div className="menu-item"><span>ყავა 3-ში-1</span><span>2 ₾</span></div>
+        <div className="menu-item"><span>ყავა 3-ში 1</span><span>2 ₾</span></div>
         <div className="menu-item"><span>თურქული ყავა</span><span>2 ₾</span></div>
         <div className="menu-item"><span>ჩამოსასხმელი ლუდი</span><span>2 ₾</span></div>
       </div>
